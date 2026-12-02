@@ -26,7 +26,7 @@ flowchart TD
 
 ---
 
-## Why "Shards" & "Stowaway"? (The Lore)
+## Why "Shards" & "Stowaway"?
 
 > **ice shards** (`/ʃɑːdz/`) — *noun:* Sharp, freestanding slivers of splintered sea ice sheared from pressure ridges, compact enough to pocket, carry, and examine up close.
 

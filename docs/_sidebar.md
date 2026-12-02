@@ -10,7 +10,7 @@
 
 - **Architecture & Design**
   - [System Architecture](architecture.md#system-architecture)
-  - [The Lore: Ice Shards & Stowaway](architecture.md#why-shards--stowaway-the-lore)
+  - [The Lore: Ice Shards & Stowaway](architecture.md#why-shards--stowaway)
   - [Wayland Layer Shell & IPC](architecture.md#wayland-layer-shell--ipc)
   - [Sub-10ms Daemon Lifecycle](architecture.md#sub-10ms-daemon-lifecycle)
   - [Auto-Paste Mechanics](architecture.md#auto-paste-mechanics)
